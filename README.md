@@ -52,6 +52,7 @@ __Account Based Marketing__ is a strategic marketing approach where B2B companie
 - [Lead Forensics](https://www.leadforensics.com/) - Uncover your anonymous B2B website visitors and fuel your business growth.
 - [Zoominfo](https://www.zoominfo.com/) - Data to connect with and close your most valuable buyers — all in one operating system.
 
+- **[Kitchen ABM Skills](https://github.com/Kitchen-Technologies/abm-skills)** - 120 open-source account-based marketing agent skills for B2B SaaS. Covers buying committee mapping, ad creative, channel strategy, platform evaluation, and 15+ industry verticals.
 ## Analytics
 Analytics is the process of examining and interpreting large sets of data in order to uncover patterns, gain insights, and drive smart marketing decisions. This involves using various tools and techniques to extract meaning from data, including statistical analysis, machine learning, and data visualization. The goal of __Data Analytics__ is to turn raw data into actionable insights that can be used to improve business operations, identify new opportunities, and solve complex problems.
   - __Analytics Dashboards__
